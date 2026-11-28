@@ -1,0 +1,12 @@
+{
+  "name": "esp32-ble-bridge",
+  "version": "1.0.0",
+  "description": "Wireless console for ESP32 over BLE: self-described commands, live parameters, telemetry and signed OTA, with a host bridge for scripts and AI agents.",
+  "keywords": ["ble", "esp32", "nordic-uart", "ota", "console", "mcp"],
+  "repository": { "type": "git", "url": "https://github.com/jhlr/esp32-ble-bridge.git" },
+  "authors": [{ "name": "jhlr" }],
+  "license": "MIT",
+  "frameworks": "arduino",
+  "platforms": "espressif32",
+  "export": { "include": ["src", "examples", "library.json", "library.properties", "LICENSE", "README.md"] }
+}

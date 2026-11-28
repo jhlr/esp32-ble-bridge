@@ -1,0 +1,14 @@
+.pio/
+__pycache__/
+*.pyc
+.venv/
+build/
+dist/
+*.bin
+secrets.h
+*.secret
+.DS_Store
+graphify-out/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
